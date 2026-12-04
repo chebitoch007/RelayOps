@@ -54,9 +54,7 @@ export default function About() {
       <section className="section">
         <div className="wrap" style={{ display: "grid", gap: "2rem clamp(2rem, 6vw, 6rem)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))", alignItems: "start" }}>
           <div>
-            <div className="photo" style={{ aspectRatio: "1 / 1", maxWidth: "24rem", background: "var(--paper-2)", display: "grid", placeItems: "center" }}>
-              <span className="muted">Founder photograph coming soon</span>
-            </div>
+            <div className="photo" role="img" aria-label="Portrait of Eliphaz Chebitoch, Founder & Systems Architect at RelayOps" style={{ aspectRatio: "1 / 1", maxWidth: "24rem", background: "var(--paper-2) url(/images/eliphaz-chebitoch.svg) center / cover no-repeat" }} />
             <h2 className="display-l" style={{ marginTop: "1.5rem" }}>Eliphaz Chebitoch</h2>
             <p className="label" style={{ marginTop: "0.75rem" }}>Founder &amp; Systems Architect</p>
           </div>
