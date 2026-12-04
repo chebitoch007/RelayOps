@@ -1,8 +1,8 @@
 # RelayOps
 
-**AI automation systems for agencies and service businesses.**
+**Engineering practical AI automation systems.**
 
-RelayOps builds practical AI workflows to help businesses respond to leads, qualify enquiries and reduce manual follow-up.
+RelayOps is an AI systems engineering company focused on designing and building practical automation for agencies and service businesses. We combine software engineering, systems architecture, AI integration, and workflow automation to help businesses respond to opportunities faster, reduce repetitive work, and improve operational efficiency.
 
 **Live site:** [relayops.site](https://www.relayops.site)
 
@@ -51,4 +51,4 @@ npm run build
 
 ## Contact
 
-**brian@relayops.site** · [relayops.site](https://www.relayops.site)
+For business enquiries, use the contact form at [relayops.site](https://www.relayops.site).
