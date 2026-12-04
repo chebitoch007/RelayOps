@@ -6,65 +6,66 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About RelayOps",
-  description: "RelayOps is a lean AI automation studio run by Brian Chebitoch. Reliable, documented systems for agencies and service businesses, with direct access to the person who builds them.",
+  description: "Meet Eliphaz Chebitoch, Founder & Systems Architect at RelayOps. An engineering-led company building practical AI automation and connected business systems.",
   alternates: { canonical: "/about" },
 };
 
 const VALUES = [
-  { h: "Honest over impressive", p: "RelayOps is a small, new agency and does not pretend otherwise. Every page on this site reflects what we have built or can demonstrably build, not what sounds good in a pitch." },
-  { h: "Reliable over clever", p: "A system that works quietly every day is worth more than a demo that impresses once. Every workflow is designed to handle failure gracefully and to be easy to understand months later." },
-  { h: "Direct access, always", p: "There is no account manager between you and the person building your system. You talk to Brian during scoping, during the build and after it is live." },
+  { h: "Honest over impressive", p: "RelayOps is an early-stage engineering company. We distinguish working implementations from live, customer-proven deployments and never invent client results." },
+  { h: "Reliable over clever", p: "A useful system must work beyond a demo. We design for clear handoffs, failure handling, documentation and maintainability." },
+  { h: "Practical over complicated", p: "Technology is a means to solve an operational problem. We start with the workflow, choose appropriate tools and build only what creates value." },
 ];
 
 const personLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Brian Chebitoch",
-  jobTitle: "Founder & Automation Engineer",
+  name: "Eliphaz Chebitoch",
+  jobTitle: "Founder & Systems Architect",
   worksFor: { "@id": `${SITE.url}/#org` },
-  alumniOf: "Multimedia University of Kenya",
-  sameAs: [SITE.linkedin],
+  sameAs: [SITE.linkedin, SITE.github],
 };
 
 export default function About() {
   return (
     <>
-      <PageHead crumbs={[{ name: "About", href: "/about" }]} title={<>Reliable systems, built by <em>one engineer</em>.</>} lede="RelayOps builds AI automation that runs in the background, hands off cleanly to a human, and is still working six months later." />
+      <PageHead crumbs={[{ name: "About", href: "/about" }]} title={<>Practical systems, built with <em>engineering discipline</em>.</>} lede="RelayOps designs and builds AI-powered workflows, software integrations and practical systems that solve real business problems." />
 
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="wrap" style={{ display: "grid", gap: "2rem clamp(2rem, 6vw, 6rem)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))" }}>
           <h2 className="display-l">Why RelayOps exists</h2>
           <div className="prose">
-            <p>Agencies and service businesses lose deals not because they are bad at what they do, but because they are slow to respond. A lead submits a form at 9 p.m. Nobody sees it until the next morning. By then, whoever replied first at 9:01 has already had the conversation.</p>
-            <p>The common advice is to hire someone to manage leads. That does not solve the structural problem. It adds headcount to a process that is still manual and still breaks at 9 p.m. on a Friday. The right answer is a system, not a person.</p>
-            <p>RelayOps was started to build those systems: not flashy AI demos, but reliable operational infrastructure that runs without anyone babysitting it and hands off to a human when a human is actually needed.</p>
+            <p>I founded RelayOps to build a sustainable business around a practical opportunity: helping organisations use AI and automation to improve how work gets done.</p>
+            <p>Many businesses still rely on disconnected tools, repetitive admin and manual follow-up. I want to engineer systems that connect those processes, reduce avoidable work and give people more time to focus on decisions and customers.</p>
+            <p>RelayOps is being built around a straightforward principle: understand the problem, design the system, build it carefully and be honest about what has—and has not—been verified.</p>
           </div>
         </div>
       </section>
 
       <section className="section on-night">
         <div className="wrap" style={{ display: "grid", gap: "2rem clamp(2rem, 6vw, 6rem)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))" }}>
+          <div><h2 className="display-l">The vision</h2></div>
           <div>
-            <h2 className="display-l">The mission</h2>
-          </div>
-          <div>
-            <p className="display-m" style={{ lineHeight: 1.2 }}>Build AI automation that is reliable enough to trust, transparent enough to understand, and documented well enough to outlast the person who built it.</p>
-            <p className="muted" style={{ marginTop: "1.5rem", maxWidth: "58ch" }}>Most automation projects fail not because the technology does not work, but because the system was built for a demo and not for daily operation. RelayOps exists to close that gap.</p>
+            <p className="display-m" style={{ lineHeight: 1.2 }}>Build RelayOps into a leading AI systems engineering company, trusted to design, integrate and support the systems behind better-run businesses.</p>
+            <p className="muted" style={{ marginTop: "1.5rem", maxWidth: "58ch" }}>The ambition is to grow from solving individual operational problems into engineering connected business infrastructure and developing reusable automation products—without compromising reliability, transparency or practical value.</p>
           </div>
         </div>
       </section>
 
       <section className="section">
-        <div className="wrap" style={{ display: "grid", gap: "2rem clamp(2rem, 6vw, 6rem)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))" }}>
+        <div className="wrap" style={{ display: "grid", gap: "2rem clamp(2rem, 6vw, 6rem)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))", alignItems: "start" }}>
           <div>
-            <h2 className="display-l">Brian Chebitoch</h2>
-            <p className="label" style={{ marginTop: "0.75rem" }}>Founder and automation engineer · Kenya</p>
+            <div className="photo" style={{ aspectRatio: "1 / 1", maxWidth: "24rem", background: "var(--paper-2)", display: "grid", placeItems: "center" }}>
+              <span className="muted">Founder photograph coming soon</span>
+            </div>
+            <h2 className="display-l" style={{ marginTop: "1.5rem" }}>Eliphaz Chebitoch</h2>
+            <p className="label" style={{ marginTop: "0.75rem" }}>Founder &amp; Systems Architect</p>
           </div>
           <div>
-            <p className="prose">IT and systems engineering background, studying Information Technology at Multimedia University of Kenya. Brian approaches AI automation as an engineering problem, not a sales pitch, which means the systems are designed to be reliable, documented, and possible to maintain without a technical team standing by.</p>
+            <p className="prose">I am an engineer focused on building practical systems. My work spans full-stack development, backend engineering, APIs and integrations, workflow automation, and applied AI.</p>
+            <p className="prose" style={{ marginTop: "1rem" }}>I approach automation as an engineering discipline: understand the process, identify the actual bottleneck, design a maintainable solution and test how it behaves when things do not go as expected.</p>
             <p style={{ marginTop: "1.5rem", display: "flex", gap: "1.5rem", flexWrap: "wrap" }}>
-              <a className="ulink ulink-static" href={SITE.linkedin} target="_blank" rel="noopener" style={{ fontWeight: 600 }}>LinkedIn</a>
-              <a className="ulink ulink-static" href={SITE.github} target="_blank" rel="noopener" style={{ fontWeight: 600 }}>GitHub</a>
+              <a className="ulink ulink-static" href={SITE.linkedin} target="_blank" rel="noopener" style={{ fontWeight: 600 }}>RelayOps on LinkedIn</a>
+              <a className="ulink ulink-static" href={SITE.github} target="_blank" rel="noopener" style={{ fontWeight: 600 }}>RelayOps on GitHub</a>
               <a className="ulink ulink-static" href={`mailto:${SITE.email}`} style={{ fontWeight: 600 }}>{SITE.email}</a>
             </p>
           </div>
@@ -73,7 +74,31 @@ export default function About() {
 
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="wrap">
-          <h2 className="display-l" style={{ marginBottom: "2.5rem" }}>How we work</h2>
+          <h2 className="display-l" style={{ marginBottom: "2.5rem" }}>Selected work &amp; experience</h2>
+          <div style={{ display: "grid", gap: "2rem", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 17rem), 1fr))" }}>
+            <article style={{ borderTop: "1px solid var(--ink)", paddingTop: "1rem" }}>
+              <p className="label">AI systems engineering · Ongoing</p>
+              <h3 className="display-m" style={{ marginTop: "0.5rem" }}>RelayOps Lead Qualification</h3>
+              <p className="prose" style={{ marginTop: "0.75rem" }}>An AI-assisted lead workflow integrating lead capture, qualification, CRM recording, notifications, booking links and workflow automation. Documented as an engineering reference build; external integrations require environment-specific configuration and live verification.</p>
+              <p style={{ marginTop: "1rem" }}><a className="ulink ulink-static" href="https://github.com/getrelayops/relayops-lead-qualification" target="_blank" rel="noopener">View repository →</a></p>
+            </article>
+            <article style={{ borderTop: "1px solid var(--ink)", paddingTop: "1rem" }}>
+              <p className="label">Freelance software development · Paid project</p>
+              <h3 className="display-m" style={{ marginTop: "0.5rem" }}>MMU Bicycle Rental</h3>
+              <p className="prose" style={{ marginTop: "0.75rem" }}>Built a Django-based bicycle rental application for a university student's project. This was a small paid freelance engagement, not an institutional deployment.</p>
+            </article>
+            <article style={{ borderTop: "1px solid var(--ink)", paddingTop: "1rem" }}>
+              <p className="label">Co-founder · Pre-launch, planned 2027</p>
+              <h3 className="display-m" style={{ marginTop: "0.5rem" }}>Rêve Africa Safaris</h3>
+              <p className="prose" style={{ marginTop: "0.75rem" }}>Co-founder responsible for Sales, Marketing &amp; Client Experience, including the website, lead conversion and itinerary design. The business is preparing for a planned 2027 launch.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <h2 className="display-l" style={{ marginBottom: "2.5rem" }}>How I work</h2>
           <dl style={{ margin: 0, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 17rem), 1fr))", gap: "2rem 2.5rem" }}>
             {VALUES.map((v) => (
               <div key={v.h} style={{ borderTop: "1px solid var(--ink)", paddingTop: "1rem" }}>
