@@ -1,13 +1,13 @@
 export const SITE = {
   name: "RelayOps",
   url: "https://www.relayops.site",
-  email: "brian@relayops.site",
-  calendly: "https://calendly.com/brian-relayops/discovery",
-  linkedin: "https://www.linkedin.com/company/relayops",
-  github: "https://github.com/chebitoch007/RelayOps",
-  tagline: "AI automation for agencies and service businesses",
+  email: "eliphaz@relayops.site",
+  calendly: "https://calendly.com/eliphazchebitoch",
+  linkedin: "https://www.linkedin.com/company/getrelayops/",
+  github: "https://github.com/getrelayops",
+  tagline: "AI systems engineering",
   description:
-    "RelayOps builds AI systems that reply to leads in seconds, qualify them, book calls and send follow-ups, so your team stops chasing and starts closing. Built for agencies and service businesses.",
+    "RelayOps designs and builds practical AI automation systems, software integrations and connected workflows that help businesses operate more efficiently.",
   gaId: "G-BQP2H77QJ9",
 } as const;
 
