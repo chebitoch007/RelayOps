@@ -10,7 +10,7 @@ export default function Footer() {
           <div style={{ maxWidth: "22rem" }}>
             <Logo />
             <p className="muted" style={{ marginTop: "1rem", fontSize: "0.9375rem" }}>
-              A lean AI automation studio helping agencies and service businesses reply faster, book more calls and scale without hiring.
+              An AI systems engineering company building practical automation, software integrations and connected workflows for businesses.
             </p>
             <p style={{ marginTop: "1.25rem", fontSize: "0.9375rem" }}>
               <span aria-hidden="true" style={{ display: "inline-block", width: 8, height: 8, borderRadius: 8, background: "var(--signal-night)", marginRight: 8 }} />

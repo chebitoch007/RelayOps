@@ -209,11 +209,11 @@ export default function Home() {
       {/* ───── Founder ───── */}
       <section className="section" aria-labelledby="who-b">
         <div className="wrap" style={{ display: "grid", gap: "2rem clamp(2rem, 6vw, 6rem)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))" }}>
-          <h2 id="who-b" className="display-l rise">One engineer. Not a sales team.</h2>
+          <h2 id="who-b" className="display-l rise">Eliphaz Chebitoch. Founder & Systems Architect.</h2>
           <div className="rise">
             <div className="prose">
-              <p>RelayOps is run by Brian Chebitoch, an automation engineer with an IT and systems background, studying Information Technology at Multimedia University of Kenya.</p>
-              <p>He treats automation as an engineering problem, not a sales pitch. That means systems designed to be reliable, documented and possible to maintain without a technical team standing by. Working with one person is a transparency advantage: the person on the discovery call is the person who builds it.</p>
+              <p>RelayOps is founded by Eliphaz Chebitoch, a systems-minded engineer focused on practical software, AI integration and workflow automation.</p>
+              <p>He approaches automation as an engineering problem: understand the process, design a maintainable solution and test how it behaves in real operating conditions. The person you speak with is directly involved in designing and building the system.</p>
             </div>
             <p style={{ marginTop: "1.5rem" }}><Link className="ulink ulink-static" href="/about" style={{ fontWeight: 600 }}>Read the full story →</Link></p>
           </div>
