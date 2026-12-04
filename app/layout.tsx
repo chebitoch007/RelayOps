@@ -29,7 +29,7 @@ const jetbrains = localFont({
   preload: false,
 });
 
-const TITLE = "RelayOps | AI Automation for Agencies & Service Businesses";
+const TITLE = "RelayOps | AI Systems Engineering";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: TITLE,
     description:
-      "Stop following up leads manually. We build AI systems that reply in seconds, qualify leads and book calls without your team touching them.",
+      "RelayOps designs and builds practical AI automation systems, software integrations and connected workflows for businesses.",
   },
   twitter: { card: "summary_large_image", title: TITLE },
   robots: {
@@ -75,7 +75,7 @@ const orgLd = {
       logo: `${SITE.url}/logo-icon.png`,
       email: SITE.email,
       sameAs: [SITE.linkedin, SITE.github],
-      founder: { "@type": "Person", name: "Brian Chebitoch" },
+      founder: { "@type": "Person", name: "Eliphaz Chebitoch", jobTitle: "Founder & Systems Architect" },
     },
     {
       "@type": "WebSite",
