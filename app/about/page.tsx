@@ -85,7 +85,7 @@ export default function About() {
             <article style={{ borderTop: "1px solid var(--ink)", paddingTop: "1rem" }}>
               <p className="label">Freelance software development · Paid project</p>
               <h3 className="display-m" style={{ marginTop: "0.5rem" }}>MMU Bicycle Rental</h3>
-              <p className="prose" style={{ marginTop: "0.75rem" }}>Built a Django-based bicycle rental application for a university student's project. This was a small paid freelance engagement, not an institutional deployment.</p>
+              <p className="prose" style={{ marginTop: "0.75rem" }}>Built a Django-based bicycle rental application for a university student&#39;s project. This was a small paid freelance engagement, not an institutional deployment.</p>
             </article>
             <article style={{ borderTop: "1px solid var(--ink)", paddingTop: "1rem" }}>
               <p className="label">Co-founder · Pre-launch, planned 2027</p>
