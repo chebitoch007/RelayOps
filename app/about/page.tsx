@@ -55,7 +55,7 @@ export default function About() {
         <div className="wrap" style={{ display: "grid", gap: "2rem clamp(2rem, 6vw, 6rem)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))", alignItems: "start" }}>
           <div>
             <div className="photo" style={{ aspectRatio: "1 / 1", maxWidth: "24rem", overflow: "hidden", background: "var(--paper-2)" }}>
-              <img src="/images/eliphaz-chebitoch.svg" alt="Portrait of Eliphaz Chebitoch, Founder & Systems Architect at RelayOps" width="512" height="512" style={{ display: "block", width: "100%", height: "100%", objectFit: "cover" }} />
+              <img src="/images/eliphaz-chebitoch.jpg" alt="Portrait of Eliphaz Chebitoch, Founder & Systems Architect at RelayOps" width="512" height="512" style={{ display: "block", width: "100%", height: "100%", objectFit: "cover" }} />
             </div>
             <h2 className="display-l" style={{ marginTop: "1.5rem" }}>Eliphaz Chebitoch</h2>
             <p className="label" style={{ marginTop: "0.75rem" }}>Founder &amp; Systems Architect</p>
