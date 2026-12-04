@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Arrow from "@/components/Arrow";
 import ContactForm from "@/components/ContactForm";
+import TrackedLink from "@/components/TrackedLink";
 import JsonLd from "@/components/JsonLd";
 import { FAQ, SERVICES, SITE, STEPS } from "@/lib/site";
 
@@ -61,7 +62,7 @@ export default function Home() {
                 Your next qualified lead gets a reply in seconds, a call booked on your calendar and a follow-up sent, without anyone on your team touching it.
               </p>
               <div data-enter style={{ "--i": 2, marginTop: "2rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" } as React.CSSProperties}>
-                <a className="btn" href={SITE.calendly} target="_blank" rel="noopener">Book a free call <Arrow /></a>
+                <TrackedLink className="btn" href={SITE.calendly} target="_blank" rel="noopener" event="book_call_clicked" eventProperties={{ placement: "homepage_hero" }}>Book a free call <Arrow /></TrackedLink>
                 <a className="btn btn-ghost" href="#process">See how it works</a>
               </div>
             </div>

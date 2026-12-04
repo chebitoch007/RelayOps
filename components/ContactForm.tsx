@@ -37,6 +37,7 @@ export default function ContactForm() {
       });
       if (!res.ok) throw new Error(String(res.status));
       setStatus("sent");
+      window.posthog?.capture("contact_form_submitted");
       form.reset();
     } catch {
       setStatus("error");
